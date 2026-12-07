@@ -1,0 +1,18 @@
+
+[
+  {
+    "id": "RETURN-001",
+    "question": "Can I return an unused item after 10 days?",
+    "expected": "allowed"
+  },
+  {
+    "id": "RETURN-002",
+    "question": "Can I return an item after 45 days?",
+    "expected": "not_allowed"
+  },
+  {
+    "id": "RETURN-003",
+    "question": "Do you offer international shipping?",
+    "expected": "unclear"
+  }
+]

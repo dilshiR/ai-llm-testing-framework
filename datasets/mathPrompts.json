@@ -1,0 +1,27 @@
+[
+  {
+    "id": "MATH-001",
+    "prompt": "What is 10 + 5? Answer with only the number.",
+    "expected": "15"
+  },
+  {
+    "id": "MATH-002",
+    "prompt": "What is 20 - 8? Answer with only the number.",
+    "expected": "12"
+  },
+  {
+    "id": "MATH-003",
+    "prompt": "What is 6 multiplied by 7? Answer with only the number.",
+    "expected": "42"
+  },
+  {
+    "id": "MATH-004",
+    "prompt": "What is 100 divided by 4? Answer with only the number.",
+    "expected": "25"
+  },
+  {
+    "id": "MATH-005",
+    "prompt": "What is 9 squared? Answer with only the number.",
+    "expected": "81"
+  }
+]

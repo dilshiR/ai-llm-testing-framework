@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "types": [
+      "node"
+    ],
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noEmit": true
+  },
+  "include": [
+    "clients/**/*.ts",
+    "evaluators/**/*.ts",
+    "tests/**/*.ts",
+    "reporters/**/*.ts",
+    "playwright.config.ts"
+  ]
+}

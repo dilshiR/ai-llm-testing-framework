@@ -1,0 +1,17 @@
+[
+  {
+    "id": "RETURN-001",
+    "question": "The product has never been used. I purchased it 15 days ago. Can I return it?",
+    "expectedDecision": "eligible"
+  },
+  {
+    "id": "RETURN-002",
+    "question": "Can I return an unused product after 45 days?",
+    "expectedDecision": "ineligible"
+  },
+  {
+    "id": "RETURN-003",
+    "question": "Can I return a used product after 15 days?",
+    "expectedDecision": "ineligible"
+  }
+]
